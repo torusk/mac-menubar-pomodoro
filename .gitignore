@@ -1,0 +1,24 @@
+# SwiftPM build artifacts
+.build/
+.swiftpm/
+
+# Xcode generated
+DerivedData/
+xcuserdata/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Vim/Emacs/VSCode etc.
+*~
+*.swp
+*.swo
+.vscode/
+
+# Logs
+*.log
+
+# User-specific config
+*.xcuserstate
